@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choele Choel </title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+
+  <style>
+   body {
+  background-color: #a0f2ce;
+  color: blue;
+}
+ 
+
+
+    .overlay {
+      background: rgba(0,0,0,0.5);
+    }
+
+    .card img {
+      border-radius: 50px;
+    }
+    .card{
+        background-color: #6bf3b8;
+        
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <header>
+    <section class="hero is-fullheight hero-bg">
+      <div class="hero-body overlay">>
+        <div class="container has-text-centered has-text-white">
+
+          <h1 class="title is-1 has-text-white">
+            Choele Choel
+          </h1>
+
+          <h2 class="subtitle is-3 has-text-warning">
+            Ciudad cabecera del departamento Avellaneda
+          </h2>
+
+          <p>
+            Valle Medio, Río Negro (-39.29, -65.66). 
+            El viento recorre los pastizales y el río acompaña el paisaje.
+          </p>
+
+          <br>
+        </div>
+      </div>
+    </section>
+  </header>
+
+ 
+  <main>
+
+ 
+    <section class="section">
+      <div class="container">
+
+        <h2 class="title has-text-centered">Un vistazo del paisaje</h2>
+
+        <div class="columns">
+
+          <article class="column">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image">
+                  <img src="multimedia/choelechoel.webp" alt="Mural Choele Choel">
+                </figure>
+              </div>
+              <div class="card-content has-text-centered">
+                <p class="title is-5">Identidad local</p>
+                <p>Raíces en nuestra tierra.</p>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="column">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image">
+                  <img src="multimedia/kenedy.webp" alt="Calle arbolada">
+                </figure>
+              </div>
+              <div class="card-content has-text-centered">
+                <p class="title is-5">Nuestras Calles</p>
+                <p>Calma y naturaleza urbana.</p>
+              </div>
+            </div>
+          </article>
+
+
+          <article class="column">
+            <div class="card">
+              <div class="card-image">
+                <figure class="image">
+                  <img src="multimedia/ruta1.webp" alt="Ruta con vehículos">
+                </figure>
+              </div>
+              <div class="card-content has-text-centered">
+                <p class="title is-5">Ruta</p>
+                <p>Camino abierto al hermoso Valle.</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+   
+    <section class="section has-text-centered">
+      <div class="container">
+        <h2 class="title">Ubicación de nuestro pueblo</h2>
+        <p>Valle Medio, Río Negro, Argentina</p>
+        <p><strong>-39.29, -65.66</strong></p>
+      </div>
+    </section>
+
+   
+    <section class="section has-text-centered">
+      <div class="container">
+
+        <h2 class="title">Escuchá el paisaje</h2>
+        <p>Grabación real del entorno (40 segundos).</p>
+
+        <br>
+
+        <audio id="paisajeAudio">
+          <source src="audio/audio.mp3" type="audio/mpeg">
+        </audio>
+
+        <button class="button is-link"
+          onclick="document.getElementById('paisajeAudio').play()">
+          ▶ Reproducir audio
+        </button>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="footer has-text-centered">
+    <p>Moises Mellado - 2026</p>
+    <p></p>
+  </footer>
+
+</body>
+</html>
